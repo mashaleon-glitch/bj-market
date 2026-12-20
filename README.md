@@ -19,3 +19,4 @@
 ## Файлы
 - `index.html` — готовый собранный сайт (один файл)
 - `index.src.html` + `app.js` + `logo.png` — исходники (стили в index.src.html, логика и каталог в app.js)
+Сайт: https://mashaleon-glitch.github.io/bj-market/
